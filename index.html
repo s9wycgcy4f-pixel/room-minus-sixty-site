@@ -3,71 +3,135 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ROOM −60 — Cinematic Escape Rooms</title>
-  <meta name="description" content="Every second brings you closer to zero. Premium cinematic escape rooms for iPhone and iPad with zero ads and unlimited hints." />
+  <title>ROOM −60 — 13 Cinematic Escape Rooms</title>
+  <meta name="description" content="Every second brings you closer to zero. 13 handcrafted cinematic escape rooms — 2 free (The Elevator & The Last Magician), 10 sixty-minute adventures, 1–8 device Squad play, zero ads, and unlimited hints." />
   <style>
-    :root { --obsidian:#090a0c; --charcoal:#15171b; --gold:#c8a567; --champagne:#e8d4ab; --ivory:#f4f0e7; --muted:#aab0ba; --line:#2e333d; }
+    :root { --obsidian:#090a0c; --charcoal:#15171b; --gold:#c8a567; --champagne:#e8d4ab; --ivory:#f4f0e7; --muted:#aab0ba; --line:#2e333d; --jade:#59b28b; }
     * { box-sizing:border-box; margin:0; padding:0; }
     body { background:var(--obsidian); color:var(--ivory); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.65; }
-    header { padding:72px 24px 56px; text-align:center; border-bottom:1px solid var(--line); background:radial-gradient(ellipse at top,#1c1812 0%,#090a0c 72%); }
+    header { padding:72px 24px 58px; text-align:center; border-bottom:1px solid var(--line); background:radial-gradient(ellipse at top,#1c1812 0%,#090a0c 72%); }
     .eyebrow { color:var(--gold); font-size:12px; letter-spacing:3px; text-transform:uppercase; font-weight:600; margin-bottom:16px; }
-    h1 { font-family:Georgia,"Times New Roman",serif; font-size:clamp(38px,7vw,62px); letter-spacing:6px; color:var(--champagne); font-weight:500; }
+    h1 { font-family:Georgia,"Times New Roman",serif; font-size:clamp(40px,7vw,66px); letter-spacing:6px; color:var(--champagne); font-weight:500; }
     .sub { color:var(--gold); font-size:13px; letter-spacing:4px; text-transform:uppercase; margin-top:8px; }
-    .tagline { font-family:Georgia,serif; font-style:italic; font-size:21px; color:var(--ivory); margin:24px auto 0; max-width:560px; }
-    main { max-width:860px; margin:0 auto; padding:52px 24px 72px; }
-    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:18px; margin-top:28px; }
-    .card { background:var(--charcoal); border:1px solid var(--line); border-radius:10px; padding:24px; }
-    .card h2 { font-family:Georgia,serif; font-size:17px; color:var(--champagne); letter-spacing:1.2px; margin-bottom:8px; font-weight:500; }
-    .card p { font-size:14px; color:var(--muted); }
+    .tagline { font-family:Georgia,serif; font-style:italic; font-size:21px; color:var(--ivory); margin:24px auto 0; max-width:600px; }
+    .meta-strip { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin-top:24px; }
+    .pill { font-size:11px; letter-spacing:1.6px; text-transform:uppercase; font-weight:600; color:var(--champagne); background:rgba(200,165,103,.12); border:1px solid rgba(200,165,103,.42); border-radius:999px; padding:6px 14px; }
+    main { max-width:960px; margin:0 auto; padding:52px 24px 72px; }
+    .section-title { font-family:Georgia,serif; color:var(--champagne); letter-spacing:2px; font-weight:500; font-size:24px; margin-bottom:8px; }
+    .section-lead { color:var(--muted); font-size:15px; max-width:740px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; margin-top:24px; }
+    .card { background:var(--charcoal); border:1px solid var(--line); border-radius:10px; padding:22px; }
+    .card.free { border-color:rgba(89,178,139,.48); }
+    .card.bonus { border-color:rgba(232,212,171,.48); background:linear-gradient(180deg,#1a1813 0%,#121317 100%); }
+    .tag { display:inline-block; font-size:10.5px; letter-spacing:1.5px; text-transform:uppercase; font-weight:700; color:var(--gold); margin-bottom:8px; }
+    .tag.jade { color:var(--jade); }
+    .card h2, .card h3 { font-family:Georgia,serif; font-size:18px; color:var(--champagne); letter-spacing:1px; margin-bottom:6px; font-weight:500; }
+    .card p { font-size:13.8px; color:var(--muted); }
     .cta-row { display:flex; flex-wrap:wrap; justify-content:center; gap:14px; margin-top:34px; }
-    a.btn { display:inline-block; padding:13px 26px; border-radius:4px; text-decoration:none; font-size:12px; letter-spacing:2px; text-transform:uppercase; font-weight:600; }
+    a.btn { display:inline-block; padding:13px 26px; border-radius:4px; text-decoration:none; font-size:12px; letter-spacing:2px; text-transform:uppercase; font-weight:700; }
     a.primary { background:linear-gradient(135deg,#e6cfa1,#c8a567,#ab874b); color:var(--obsidian); }
     a.secondary { border:1px solid rgba(200,165,103,.6); color:var(--ivory); }
+    .divider { border:0; border-top:1px solid var(--line); margin:46px 0; }
+    .bundles { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin-top:20px; }
+    .bundle { background:#111317; border:1px solid rgba(200,165,103,.32); border-radius:8px; padding:16px 18px; }
+    .bundle strong { display:block; color:var(--champagne); font-size:15px; margin-bottom:2px; }
+    .bundle span { color:var(--gold); font-size:13px; font-weight:600; }
+    .bundle small { display:block; color:var(--muted); font-size:12.5px; margin-top:4px; }
     footer { border-top:1px solid var(--line); padding:28px 24px; text-align:center; color:var(--muted); font-size:12px; }
     footer a { color:var(--champagne); text-decoration:none; margin:0 10px; }
   </style>
 </head>
 <body>
   <header>
-    <div class="eyebrow">00 : 60 &nbsp;·&nbsp; iPhone &amp; iPad</div>
+    <div class="eyebrow">00 : 60 &nbsp;·&nbsp; Web, iPhone &amp; iPad</div>
     <h1>ROOM −60</h1>
-    <div class="sub">Cinematic Escape Rooms</div>
+    <div class="sub">13 Cinematic Escape Rooms</div>
     <p class="tagline">Every second brings you closer to zero.</p>
+    <div class="meta-strip">
+      <span class="pill">13 Handcrafted Worlds</span>
+      <span class="pill">2 Permanently Free</span>
+      <span class="pill">1–8 Device Squad Play</span>
+      <span class="pill">Zero Ads · Zero Subscriptions</span>
+    </div>
     <div class="cta-row">
-      <a class="btn primary" href="support.html">Support &amp; FAQ</a>
+      <a class="btn primary" href="https://borealarcade.ca/play/?game=room-60">Play Free in Browser →</a>
+      <a class="btn secondary" href="support.html">Support &amp; FAQ</a>
       <a class="btn secondary" href="privacy.html">Privacy Policy</a>
     </div>
   </header>
+
   <main>
-    <h2 style="font-family:Georgia,serif;color:#e8d4ab;letter-spacing:2px;font-weight:500;font-size:22px;">The Elevator — Permanently Free</h2>
-    <p style="color:#aab0ba;margin-top:10px;font-size:15px;">Step aboard Car 04 of Meridian Tower — stalled forty-seven floors above an empty street with the maintenance clock frozen at 00:60. Explore full-bleed panoramic viewpoints, tilt and flip 3D archival clues, answer the emergency dispatch telephone, and discover which ending awaits on the roof.</p>
+    <h2 class="section-title">Two Complete Escapes — Permanently Free</h2>
+    <p class="section-lead">Start instantly in your browser or on iOS with zero account required. Every experience includes all four difficulties (Explorer, Adventurer, Expert, Mastermind), unlimited free hints, Timed and Relaxed modes, and all endings.</p>
+    <div class="grid">
+      <article class="card free">
+        <span class="tag jade">Free · 10 Min · Suspense</span>
+        <h3>The Elevator</h3>
+        <p>Meridian Tower, Floor 47. Car 04 stalls at midnight and the emergency phone insists the building was abandoned twenty years ago. Discover 3 endings.</p>
+      </article>
+      <article class="card free">
+        <span class="tag jade">Free · 10 Min · Mystery</span>
+        <h3>The Last Magician</h3>
+        <p>Grand Bellwether Theatre, 1928. After a sold-out vanishing act, unlock optical mirrors, trick boxes, and Alistair's hidden stage passage. Discover 2 endings.</p>
+      </article>
+    </div>
+
+    <hr class="divider" />
+
+    <h2 class="section-title">Ten 60-Minute Premium Adventures &amp; Secret Bonus</h2>
+    <p class="section-lead">Every room is built from scratch with distinct architecture, bespoke interaction SFX, voice acting, live animated weather &amp; lighting, and unique puzzle mechanics — zero recycled rooms.</p>
+    <div class="grid">
+      <article class="card"><span class="tag">Thriller · 60 Min · CAD $4.99</span><h3>The Last Flight</h3><p>Charter 060 pitches through a North Atlantic storm with no crew aboard and conflicting passenger logs.</p></article>
+      <article class="card"><span class="tag">Adventure · 60 Min · CAD $4.99</span><h3>The Sunken City</h3><p>2,400 meters underwater inside a deep-sea station overlooking ancient submerged ruins.</p></article>
+      <article class="card"><span class="tag">Investigation · 60 Min · CAD $4.99</span><h3>The Grand Heist</h3><p>Midnight lockdown at the Alden Museum — untangle alibis, ultraviolet clues, and a silent vault.</p></article>
+      <article class="card"><span class="tag">Horror · 60 Min · CAD $4.99</span><h3>The House That Remembers</h3><p>A Victorian estate whose portraits, mirrors, and doorways shift every time you turn away. Includes reduced-scare mode.</p></article>
+      <article class="card"><span class="tag">Adventure · 60 Min · CAD $4.99</span><h3>The Pharaoh's Last Secret</h3><p>Align bronze sun mirrors and decode an ancient sandstone sanctuary as the sands rise.</p></article>
+      <article class="card"><span class="tag">Sci-Fi · 60 Min · CAD $4.99</span><h3>Orbital 7</h3><p>Low Earth orbit. Delayed crew diaries contradict an AI claiming zero other survivors exist.</p></article>
+      <article class="card"><span class="tag">Mystery · 60 Min · CAD $4.99</span><h3>The Midnight Express</h3><p>Six luxury winter carriages, 1924. Reconstruct timelines and contradictory statements before arrival.</p></article>
+      <article class="card"><span class="tag">Sci-Fi · 60 Min · CAD $4.99</span><h3>The Clockmaker's Paradox</h3><p>One workshop trapped across 1890, 2026, and 2140 — plant clues in the past to unseal the future.</p></article>
+      <article class="card"><span class="tag">Thriller · 60 Min · CAD $4.99</span><h3>Whiteout</h3><p>Borealis Outpost at −38°C. Follow thermal traces and radio logs across an isolated Arctic blizzard.</p></article>
+      <article class="card"><span class="tag">Finale · 60 Min · CAD $4.99</span><h3>Room Minus Sixty</h3><p>Ten doors converge on timestamp 00:60. Independently solvable, with a bonus ending for veterans.</p></article>
+      <article class="card bonus"><span class="tag">Secret Bonus · Free Unlock</span><h3>The Archivist</h3><p>Complimentary 60-minute vault unlocked free once all 40 original premium difficulty variations are completed.</p></article>
+    </div>
+
+    <div class="bundles">
+      <div class="bundle"><strong>Three-Room Collection</strong><span>CAD $12.99</span><small>The Last Flight, The Sunken City &amp; The House That Remembers.</small></div>
+      <div class="bundle"><strong>Five-Room Collection</strong><span>CAD $19.99</span><small>First five 60-minute premium adventures permanently unlocked.</small></div>
+      <div class="bundle"><strong>Complete Ten-Room Collection</strong><span>CAD $34.99</span><small>All ten original 60-minute premium experiences permanently owned.</small></div>
+    </div>
+
+    <hr class="divider" />
+
+    <h2 class="section-title">Designed for Immersion &amp; Shared Play</h2>
     <div class="grid">
       <div class="card">
+        <h2>1–8 Device Squad Mode</h2>
+        <p>Buy once, invite up to 8 phones free. Each device receives unique Seat Codes, assigned specialist roles, owned stations, and a live Mission Briefing — over local Wi-Fi/LAN, browser tabs, or Synced Seed.</p>
+      </div>
+      <div class="card">
         <h2>Zero Ads. No Subscriptions.</h2>
-        <p>Every experience includes all four difficulty tiers (Explorer, Adventurer, Expert, Mastermind), unlimited free hints, Timed and Relaxed modes, and all endings.</p>
+        <p>No energy bars, no paid hints, no loot boxes, and no recurring fees. Every purchase is permanent and includes all four difficulty tiers and all endings.</p>
       </div>
       <div class="card">
-        <h2>Studio Voice Acting</h2>
-        <p>Atmospheric music, reactive spatial effects, expressive voice narration, and offline accessibility read-aloud built directly into the app.</p>
-      </div>
-      <div class="card">
-        <h2>Living Room TV Mode</h2>
-        <p>Mirror your iPhone or iPad to Apple TV or AirPlay 2 with oversized readable typography and spoken clues for effortless group play.</p>
+        <h2>Bespoke Audio &amp; Living Worlds</h2>
+        <p>Each room features distinct acoustic SFX packs, original ambient music, studio voice narration, offline accessibility read-aloud, and live animated weather and lighting effects.</p>
       </div>
       <div class="card">
         <h2>Private &amp; Offline-Ready</h2>
-        <p>No account required. No tracking. Play anywhere offline with automatic saves and a collectible Escape Passport.</p>
+        <p>No account required. No tracking. Automatic saves, an integrated investigation notebook, local Escape Passport medals, and 52 room-and-difficulty leaderboard boards.</p>
       </div>
     </div>
   </main>
+
   <footer>
     <p>
       <a href="index.html">Home</a> ·
+      <a href="https://borealarcade.ca/play/?game=room-60">Play in Browser</a> ·
       <a href="support.html">Support</a> ·
       <a href="privacy.html">Privacy Policy</a> ·
       <a href="terms.html">Terms of Use</a>
     </p>
-    <p style="margin-top:10px;">© 2026 Tyler Comeau · Alberta, Canada · ROOM −60 is a working commercial title subject to trademark clearance.</p>
+    <p style="margin-top:10px;">© 2026 Tyler Comeau · Alberta, Canada · Part of <a href="https://comeauenterprises.ca">Comeau Enterprises</a> · ROOM −60 is a working commercial title subject to trademark clearance.</p>
   </footer>
 </body>
 </html>
